@@ -10,19 +10,19 @@ class Mdrun < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.1/mdrun-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "77376481c25ab008a806283bc76e6a264529f7e425ed0564a2d7cf8903e42459"
+      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.2/mdrun-v0.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "6995da124b7e218f3d0d7edfd9e3b08812d676b765e9ec21527fff7b4f8959ba"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.1/mdrun-v0.4.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "dca7bf878d5719e6fa52edbd011f495c7a89c4f08bd7b6006f4d9913ae2e3316"
+      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.2/mdrun-v0.4.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0dd689183e20a7a60fe5038726e3c00eae0b404b374e2dd85e7cd70ab5ca2c25"
     end
     on_arm do
-      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.1/mdrun-v0.4.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dc585f552b51e3e64b55e50c28ed0d17a88baa0cabaca22c7bbe9a4af523e667"
+      url "https://github.com/mbackschat/mdrun/releases/download/v0.4.2/mdrun-v0.4.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bfe76afefa93de80a3ce5ee2ed7b1b5046527a1d5287d45659db444d83bccfd8"
     end
   end
 
