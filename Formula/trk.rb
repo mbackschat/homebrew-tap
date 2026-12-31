@@ -3,27 +3,27 @@ class Trk < Formula
   desc "Project task tracker for coding agents"
   homepage "https://github.com/mbackschat/trk"
   license "MIT"
-  # No version line: Homebrew reads 0.1.0 from each address and its audit refuses a second statement of it.
+  # No version line: Homebrew reads 0.2.0 from each address and its audit refuses a second statement of it.
 
   # trk needs git 2.31. macOS has it from Monterey on; a Linux system may be older.
   uses_from_macos "git", since: :monterey
 
   on_macos do
-    url "https://github.com/mbackschat/trk/releases/download/v0.1.0/trk-0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "a304d38f5b6823bb99f1cf9760c3d6f13e00ac130a18e0f93ee06e8737e210a1"
+    url "https://github.com/mbackschat/trk/releases/download/v0.2.0/trk-0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "f1b012568f63b0b19248696e6ea26c5df66997438e5f04a5e370bd11d22ac988"
     # An Intel Mac is refused with this requirement. Without an address Homebrew would only say that there is none.
     depends_on arch: :arm64
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mbackschat/trk/releases/download/v0.1.0/trk-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "eb65bc4a0c404853ad2fd8763009aedaf551ce926ab9daa2400204c0581b3464"
+      url "https://github.com/mbackschat/trk/releases/download/v0.2.0/trk-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a88b7b4bc57ff3117f692cf11f2b8e267b2ae6b3676a1486fef151d3f5b45165"
       depends_on arch: :x86_64
     end
     on_arm do
-      url "https://github.com/mbackschat/trk/releases/download/v0.1.0/trk-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1794626ed8ffbaccc122d4bf00b55988f9278115cf9ad659ede221bd31be5fc2"
+      url "https://github.com/mbackschat/trk/releases/download/v0.2.0/trk-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "04e2f148dff3fee656f72f8efad2ab4f79a88a43379ee327ae54689c5e747e4f"
       depends_on arch: :arm64
     end
   end
