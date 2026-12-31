@@ -59,6 +59,19 @@ mdrun --help
 
 The formula verifies the release archive checksum and installs offline manuals and license notices. Worker applications need their own runtimes and adapters; see the [warm execution guide](https://github.com/mbackschat/mdrun/blob/main/docs/guides/sessions.md). Update with `brew update` and `brew upgrade mdrun`.
 
+## trk
+
+[trk](https://github.com/mbackschat/trk) is the project task tracker for coding agents: they take the next issue, ask, and hand their work over for review.
+
+Requires macOS on Apple Silicon or Linux on x86_64 or ARM64. Install the prebuilt program without a Rust toolchain:
+
+```sh
+brew install mbackschat/tap/trk
+trk --help
+```
+
+The formula verifies the checksum of the release archive and installs the manuals and license notices. Update with `brew update` and `brew upgrade trk`. The formula is written by [distribution.py](https://github.com/mbackschat/trk/blob/main/docs/packaging.md#making-a-release) in the repository of trk.
+
 ## Maintaining the formula
 
 For an Agent Monitor release, run `python3 scripts/update-homebrew.py VERSION` from its source repository after publishing the GitHub release. The helper updates [the CLI formula](Formula/agent-monitor.rb) and [the Mac cask](Casks/agent-monitor-app.rb), audits both recipes, tests the installed CLI, and verifies the cask download’s version, signature, notarization ticket and Gatekeeper acceptance before pushing. Follow the [release guide](https://github.com/mbackschat/agent-monitor/blob/main/docs/releasing.md) for preparation and recovery.
